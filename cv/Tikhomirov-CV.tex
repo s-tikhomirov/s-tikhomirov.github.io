@@ -1,0 +1,257 @@
+% https://www.overleaf.com/4213310gfpzyz
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% "ModernCV" CV and Cover Letter
+% LaTeX Template
+% Version 1.11 (19/6/14)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Xavier Danaux (xdanaux@gmail.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+% Important note:
+% This template requires the moderncv.cls and .sty files to be in the same 
+% directory as this .tex file. These files provide the resume style and themes 
+% used for structuring the document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%------------------------------------------------
+
+\documentclass[10pt,a4paper,sans]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
+\moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{purple} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+
+%\usepackage{lipsum} % Used for inserting dummy 'Lorem ipsum' text into the template
+\usepackage{fontawesome}
+
+\usepackage[scale=0.75]{geometry} % Reduce document margins
+%\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
+\setlength{\makecvtitlenamewidth}{12.5cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
+
+% http://tex.stackexchange.com/a/8858
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{textcomp}
+
+%-------------------------------------------
+%	NAME AND CONTACT INFORMATION SECTION
+%-------------------------------------------
+
+\firstname{Sergei} % Your first name
+\familyname{Tikhomirov} % Your last name
+
+% All information in this block is optional, comment out any lines you don't need
+\title{Blockchain Protocol Researcher}
+\address{}{Berlin, Germany}
+%\mobile{}
+\email{sergey.s.tikhomirov@gmail.com}
+\homepage{http://s-tikhomirov.github.io/about/}{s-tikhomirov.github.io/about/} % The first argument is the url for the clickable link, the second argument is the url displayed in the template - this allows special characters to be displayed such as the tilde in this example
+\extrainfo{ \faLinkedin\ sergeitikhomirov \\ \faGithub\ s-tikhomirov }
+%\faSkype\ serge\_tikhomirov \\ 
+%\photo[80pt][0.2pt]{pictures/photo} % The first bracket is the picture height, the second is the thickness of the frame around the picture (0pt for no frame)
+%\quote{My mission is to advance individual financial sovereignty by combining deep research with pragmatic implementation.}
+
+%\cventry{years}{degree/job title}{institution/employer}{localization}{optional: grade/...}{optional: comment/job description}
+
+%----------------------------------
+
+\begin{document}
+
+\makecvtitle % Print the CV title
+
+I'm a blockchain researcher and protocol engineer focused on security, privacy, and scalability.
+
+I've worked across diverse topics—from smart contract security to P2P network privacy and protocol design. I currently develop incentivized communication protocols at Waku, using libp2p and zero-knowledge tools. I closely follow rollup and ZK developments, which I see as key to scaling blockchains while preserving decentralization. Previously at Chaincode Labs (Bitcoin Core contributors) and the University of Luxembourg (PhD), I've published peer-reviewed research on Ethereum security, deanonymization, and Lightning Network attacks. I'm also the co-host of Basic Block Radio, a technical podcast covering rollups, ZK, MEV, and more.
+
+
+
+%--------------------------------
+
+\section{Professional Experience}
+
+\cventry{2023 -- present}{Protocol Research Engineer}{Waku (IFT / Status)}{}{}{}
+\cvlistitem{Implemented a proof-of-concept incentivization protocol in Nim for Waku light nodes}
+\cvlistitem{Developed smart contracts in Solidity for RLN, Waku's ZK-based spam protection}
+\cvlistitem{Co-authored academic papers accepted to peer-reviewed venues (IEEE DAPPS, DLT)}
+\cventry{2021 -- 2022}{Postdoctoral Researcher}{Chaincode Labs}{New York}{US}{}
+\cvlistitem{Proposed a novel fee scheme against denial-of-service attacks in the Lightning Network (under development by major Lightning implementations)}
+\cventry{2020 -- 2021}{Postdoctoral Researcher}{University of Luxembourg}{Luxembourg}{}{}
+\cvlistitem{Modeled the balance probing privacy attack in the Lightning Network}
+\cvlistitem{Contributed to a chapter on security and privacy for "\href{https://www.oreilly.com/library/view/mastering-the-lightning/9781492054856/}{Mastering the Lightning Network}"}
+\cventry{2016 -- 2020}{PhD Candidate}{University of Luxembourg}{Luxembourg}{}{}
+\cvlistitem{Described a P2P-level deanonymization method in Bitcoin, Monero, and Zcash}
+\cvlistitem{Developed a vulnerability detection tool for Solidity smart contracts}
+\cvlistitem{Designed a functional domain-specific language for financial contracts on Ethereum}
+\cvlistitem{Worked as a teaching assistant for a computer networking course}
+\cvlistitem{Supervised student projects on blockchain-related topics}
+
+\cventry{2013 -- 2016}{Information Security Analyst}{SmartDec}{Moscow}{Russia}{}
+\cvlistitem{Classified and formalized dangerous code patterns in various programming languages}
+
+%\cventry{Oct 2014 -- Oct 2017}{Author and Translator}{Bitnovosti.com}{}{}{Bitnovosti is the leading Russian-language website on Bitcoin and related topics}
+%\cvlistitem{Writing and translating articles about Bitcoin and blockchain technologies}
+
+%\cventry{Jul 2013, \\ Jul 2012}{Teaching Assistant}{A. P. Savin mathematical tournament for schoolchildren}{Kostroma, Russia}{}{}
+%\cventry{Feb 2009 -- present}{Judge}{Multiple one-day mathematical competitions for schoolchildren}{Moscow}{}{}
+
+
+%-------------------------------
+
+%\section{Doctoral Thesis}
+%\cvitem{Title}{\emph{Security and Privacy of Blockchain Protocols and Applications}}
+%\cvitem{Year}{2020}
+%\cvitem{Supervisor}{Prof. Alex Biryukov}
+%\cvitem{Description}{A study of security and privacy aspects of Bitcoin, Ethereum, and the Lightning Network}
+
+%-------------------------------
+
+
+\section{Open Source Contributions}
+
+\cventry{}{LN Probing Simulator}{A simulator of probing attacks in the Lightning Network (Python)}{\url{https://github.com/s-tikhomirov/ln-probing-simulator}}{}{}
+\cventry{}{LN Jamming Simulator}{A jamming-focused Lightning Network simulator (Python)}{\url{https://github.com/s-tikhomirov/ln-jamming-simulator}}{}{}
+%\cventry{}{LN Jamming Simulator (Rust)}{A re-implementation of the jamming simulator in Rust}{\url{https://github.com/s-tikhomirov/ln-jamming-simulator-rust}}{}{}
+%\cventry{}{CryptoLUX asset management}{A PoC privacy-preserving smart contract solution for asset management}{Joint 1st prize at the Luxblock hackathon, 2017 (CryptoLUX team)}{}{}
+%\cventry{}{getroutevia}{A c-lightning plugin to generate routes via specified nodes}{https://github.com/s-tikhomirov/getroutevia}{}{}
+%\cventry{}{Pethreon}{An Ethereum smart contract for recurring payments}{https://github.com/s-tikhomirov/pethreon}{}{}
+\cventry{}{Smart Contract Languages}{A list of smart contract programming languages}{\url{https://github.com/s-tikhomirov/smart-contract-languages}}{}{}
+%\cventry{}{Blockchain Podcasts}{A list of podcasts about blockchain / cryptocurrency}{\url{https://github.com/s-tikhomirov/blockchain-podcasts}}{}{}
+\cventry{}{Solidity LaTeX Highlighting}{A {\LaTeX} template for Solidity code examples}{\url{https://github.com/s-tikhomirov/solidity-latex-highlighting}}{}{}
+
+
+
+\section{Podcast}
+
+\cventry{}{Basic Block Radio}{A tech-focused Russian-language podcast started in 2017 with 200+ episodes and guests from Matter Labs, Zerion, Solana, 1inch, Aave, Chainlink, and more}{\url{https://basicblockradio.com/}}{}{}
+
+
+
+\section{Selected Publications}
+
+\cventry{2024}{H. Cornelius, S. Tikhomirov, A. Revuelta, S. P. Vivier, A. Challani}{The Waku Network as Infrastructure for dApps}{DLT 2024}{}{}
+\cventry{2022}{C. Shikhelman, S. Tikhomirov}{Unjamming Lightning: A Systematic Approach}{}{}{}
+\cventry{2021}{A. Biryukov, G. Naumenko, S. Tikhomirov}{Analysis and Probing of Parallel Channels in the Lightning Network}{FC 2022}{}{}
+%\cventry{2021}{R. Pickhardt, S. Tikhomirov, A. Biryukov, M. Nowostawski}{Security and Privacy of Lightning Network Payments with Uncertain Channel Balances}{}{}{}
+%\cventry{2020}{S.~Tikhomirov, R.~Pickhardt, A.~Biryukov, M.~Nowostawski}{Probing Channel Balances in the Lightning Network}{}{}{}
+\cventry{2020}{S.~Tikhomirov, P.~Moreno-Sanchez, M.~Maffei}{A Quantitative Analysis of Security, Anonymity and Scalability for the Lightning Network}{IEEE EuroS\&P, workshop}{}{}
+\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Deanonymization and Linkability of Cryptocurrency Transactions Based on Network Analysis}{IEEE EuroS\&P}{}{}
+%\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Security and Privacy of Mobile Wallet Users in Bitcoin, Dash, Monero, and Zcash}{Pervasive and Mobile Computing}{}{}
+%\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Transaction Clustering Using Network Traffic Analysis for Bitcoin and Derived Blockchains}{CryBlock 2019}{}{}
+\cventry{2018}{S.~Tikhomirov, E.~Voskresenskaya, I.~Ivanitskiy, R.~Takhaviev, E.~Marchenko, Y.~Aleksandrov}{SmartCheck: Static Analysis of Ethereum Smart Contracts}{WETSEB 2018}{}{}
+%\cventry{2018}{A.~Biryukov, D.~Khovratovich, S.~Tikhomirov}{Privacy-preserving KYC on Ethereum}{ERCIM Blockchain Workshop 2018}{}{}
+\cventry{2017}{S.~Tikhomirov}{Ethereum: State of Knowledge and Research Perspectives}{FPS 2017}{}{}
+\cventry{2017}{A.~Biryukov, D.~Khovratovich, S.~Tikhomirov}{Findel: Secure Derivative Contracts for Ethereum}{FC 2017, workshop}{}{}
+
+
+
+%-------------------------------
+
+%\section{Master Thesis}
+%\cvitem{Title}{\emph{Optimization of investment portfolio}}
+%\cvitem{Supervisor}{Professor Andrey Lukyanitsa}
+%\cvitem{Description}{Applying genetic algorithms to the problem of investment portfolio optimization}
+
+
+
+
+
+%-------------------------------
+
+\section{Education}
+\cventry{2016--2020}{University of Luxembourg}{}{Laboratory of Algorithmics, Cryptology and Security}{PhD: Security and Privacy of Blockchain Protocols and Applications. Advisor: Prof. Alex Biryukov}{}
+\cventry{2008--2013}{Lomonosov Moscow State University}{Faculty of Computational Mathematics and Cybernetics}{Department of Automation for Scientific Research}{MSc, BSc}{}
+%\cventry{1998--2008}{Moscow South-West Gymnasium \textnumero 1543}{}{}{}{}
+
+
+%-------------------------------
+
+%\section{Hackathons}
+%\cventry{Feb 2017}{Edcon}{Paris}{}{}{European Ethereum Development Conference}
+%\cventry{May 2016}{PHDays VI}{Moscow}{}{}{International 2-day forum on information security organized by Positive Technologies}
+%\cventry{Apr 2016}{Seminar at the Skolkovo Institute of Science and Technology}{Moscow}{}{}{Gave a talk on Bitcoin and blockchain technologies}
+%\cventry{Apr 2016}{Bitcoin \& Blockchain Conference 2016}{Moscow}{}{}{}
+%\cventry{Nov 2015}{ZeroNights}{Moscow}{}{}{International 2-day conference on information security organized by Digital Security}
+%\cventry{Oct 2015}{Workshop on Registering property on the blockchain}{Moscow}{}{}{Organized by the Higher School of Economics and Qiwi}
+%\cventry{May 2015}{PHDays V}{Moscow}{}{}{International 2-day forum on information security organized by Positive Technologies}
+%\cventry{Apr 2015}{Bitcoin Conference 2015}{Moscow}{}{}{}
+%\cventry{Aug 2014}{Bitcoin Conference 2014}{Saint Petersburg}{}{}{}
+%\cventry{Jun 2014}{Seminar at the Higher School of Economics}{Moscow}{}{}{Gave an introductory talk on Bitcoin}
+%\cvitem{2016}{Sberbank}
+%\cvitem{2016}{GMS Services}
+
+
+%-----------------------------
+\iffalse
+\section{Massive Online Open Courses (completed; selection)}
+
+% algorithms & data structures
+\cventry{}{Algorithms, Part I}{Princeton University}{}{}{}
+\cventry{}{Algorithms: Design and Analysis}{Stanford University}{}{}{}
+\cventry{}{Functional Programming Principles in Scala}{École Polytechnique Fédérale de Lausanne}{}{}{}
+%\cventry{}{Functional Programming Design in Scala}{École Polytechnique Fédérale de Lausanne}{}{}{}
+%\cventry{}{Cloud Computing Concepts}{University of Illinois at Urbana-Champaign}{}{}{}
+%\cventry{}{Paradigms of Computer Programming}{Universit{\'e} catholique de Louvain}{edX}{}{}
+%\cventry{}{Mining Massive Datasets}{Stanford University}{}{}{}
+
+% information security & cryptography
+\cventry{}{Cryptography I}{Stanford University}{}{}{}
+\cventry{}{Cybersecurity Specialization}{University of Maryland, College Park}{}{}{Includes courses on Software Security, Cryptography, Hardware Security, and Usable Security.}
+\cventry{}{Malicious Software and its Underground Economy}{University of London}{}{}{}
+\cventry{}{Bitcoin and Cryptocurrency Technologies}{Princeton University}{}{}{}
+
+
+% mathematics
+%\cventry{}{Modern Combinatorics}{Moscow Institute of Physics and Technology}{}{}{}
+
+% economics
+%\cventry{}{The Power of Microeconomics / Macroeconomics}{University of California, Irvine}{}{}{}
+%\cventry{}{Microeconomics Principles}{University of Illinois at Urbana-Champaign}{}{}{}
+%\cventry{}{Financial Markets and Institutions}{Higher School of Economics (Moscow)}{}{}{}
+%\cventry{}{Institutional Economics}{Higher School of Economics (Moscow)}{}{}{}
+%\cventry{}{Informatik f{\"u}r {\"O}konomen}{University of Zurich}{}{}{}
+
+% other
+%\cventry{}{Understanding Europe}{HEC Paris}{}{}{}
+\fi
+
+%-----------------------------
+\iftrue
+\section{Programming Skills}
+
+\cvitem{Code}{\texttt{Solidity, Python (network simulations), Nim (libp2p),  Rust}}
+\cvitem{Markup}{\texttt{LaTeX, Markdown}}
+\cvitem{VCS}{\texttt{git}}
+%\cvitem{Frameworks}{\textsc{Struts2, Sharepoint 2010, OpenEdx}}
+%\cvitem{Software}{\textsc{HP Fortify, IBM AppScan}}
+%\cvitem{OS}{\textsc{Windows, GNU/Linux}}
+\fi
+
+%----------------------------
+
+\section{Languages}
+
+%\cvlanguage{English}{Fluent}{}
+% (Goethe-Zertifikat C2 2015)
+\cvitem{}{English: fluent, German: intermediate, Russian: native}
+
+%----------------------------
+
+\section{Nationality}
+
+\cvitem{}{Luxembourg (EU), Russia}
+%-----------------------------
+
+\section{Hobbies}
+\renewcommand{\listitemsymbol}{-~} % Changes the symbol used for lists
+\cvitem{}{Hiking, cycling, podcasting}
+
+\end{document}
