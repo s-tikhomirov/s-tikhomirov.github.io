@@ -25,12 +25,13 @@
 %	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
 %------------------------------------------------
 
-\documentclass[10pt,a4paper,sans]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
+\documentclass[11pt,a4paper,sans]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
 \moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
 \moderncvcolor{purple} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+\microtypesetup{expansion=false}
+\usepackage[default]{sourcesanspro}
 
 %\usepackage{lipsum} % Used for inserting dummy 'Lorem ipsum' text into the template
-\usepackage{fontawesome}
 
 \usepackage[scale=0.75]{geometry} % Reduce document margins
 %\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
@@ -50,13 +51,13 @@
 \familyname{Tikhomirov} % Your last name
 
 % All information in this block is optional, comment out any lines you don't need
-\title{Blockchain Protocol Researcher}
+\title{Protocol Research Engineer}
 \address{}{Berlin, Germany}
 %\mobile{}
 \email{sergey.s.tikhomirov@gmail.com}
-\homepage{http://s-tikhomirov.github.io/about/}{s-tikhomirov.github.io/about/} % The first argument is the url for the clickable link, the second argument is the url displayed in the template - this allows special characters to be displayed such as the tilde in this example
-\extrainfo{ \faLinkedin\ sergeitikhomirov \\ \faGithub\ s-tikhomirov }
-%\faSkype\ serge\_tikhomirov \\ 
+\homepage{s-tikhomirov.github.io}
+\social[linkedin]{sergeitikhomirov}
+\social[github]{s-tikhomirov}
 %\photo[80pt][0.2pt]{pictures/photo} % The first bracket is the picture height, the second is the thickness of the frame around the picture (0pt for no frame)
 %\quote{My mission is to advance individual financial sovereignty by combining deep research with pragmatic implementation.}
 
@@ -68,34 +69,41 @@
 
 \makecvtitle % Print the CV title
 
-I'm a blockchain researcher and protocol engineer focused on security, privacy, and scalability.
-
-I've worked across diverse topics—from smart contract security to P2P network privacy and protocol design. I currently develop incentivized communication protocols at Waku, using libp2p and zero-knowledge tools. I closely follow rollup and ZK developments, which I see as key to scaling blockchains while preserving decentralization. Previously at Chaincode Labs (Bitcoin Core contributors) and the University of Luxembourg (PhD), I've published peer-reviewed research on Ethereum security, deanonymization, and Lightning Network attacks. I'm also the co-host of Basic Block Radio, a technical podcast covering rollups, ZK, MEV, and more.
+I specify and implement blockchain protocols, with a focus on security and privacy of off-chain systems and smart contracts.
+Most recently at Logos, a privacy-focused P2P stack.
 
 
 
 %--------------------------------
 
+\section{Skills}
+\cvitem{Code}{Rust, Solidity, Nim (libp2p), Python (network simulation)}
+\cvitem{Domains}{Zero-knowledge protocols (RISC~Zero, Rate-Limiting~Nullifiers), Layer-2 rollups, P2P~protocol design, smart-contract security, Lightning~Network security}
+
+%--------------------------------
+
 \section{Professional Experience}
 
-\cventry{2023 -- present}{Protocol Research Engineer}{Waku (IFT / Status)}{}{}{}
-\cvlistitem{Implemented a proof-of-concept incentivization protocol in Nim for Waku light nodes}
-\cvlistitem{Developed smart contracts in Solidity for RLN, Waku's ZK-based spam protection}
-\cvlistitem{Co-authored academic papers accepted to peer-reviewed venues (IEEE DAPPS, DLT)}
+\cventry{2023 -- 2026}{Protocol Research Engineer}{Logos}{}{}{}
+\cvlistitem{Specified an on-chain payment-stream protocol and built a Rust proof-of-concept on the Logos Execution~Zone (RISC~Zero~zkVM)}
+\cvlistitem{Specified the Status~Network membership contract for Rate-Limiting~Nullifiers (a~zero-knowledge rate limit) and reviewed its Solidity implementation}
+\cvlistitem{Prototyped the integration of payment proofs into a Logos~Messaging service protocol in Nim (nim-libp2p)}
+\cvlistitem{Co-authored papers on Logos~Messaging (DLT~2024, IEEE~DAPPS~2024)}
 \cventry{2021 -- 2022}{Postdoctoral Researcher}{Chaincode Labs}{New York}{US}{}
-\cvlistitem{Proposed a novel fee scheme against denial-of-service attacks in the Lightning Network (under development by major Lightning implementations)}
-\cventry{2020 -- 2021}{Postdoctoral Researcher}{University of Luxembourg}{Luxembourg}{}{}
-\cvlistitem{Modeled the balance probing privacy attack in the Lightning Network}
-\cvlistitem{Contributed to a chapter on security and privacy for "\href{https://www.oreilly.com/library/view/mastering-the-lightning/9781492054856/}{Mastering the Lightning Network}"}
-\cventry{2016 -- 2020}{PhD Candidate}{University of Luxembourg}{Luxembourg}{}{}
+\cvlistitem{Proposed a countermeasure against Lightning jamming: fees on failed payments and jamming-aware reputation}
+\cvlistitem{Built Python simulators of Lightning channel jamming and balance probing}
+\cventry{2020 -- 2021}{Postdoctoral Researcher}{University of Luxembourg}{}{}{}
+\cvlistitem{Modeled the balance-probing privacy attack in the Lightning~Network}
+\cvlistitem{Contributed to O'Reilly's \href{https://www.oreilly.com/library/view/mastering-the-lightning/9781492054856/}{Mastering~the~Lightning~Network} (the chapter on security and privacy)}
+\cventry{2016 -- 2020}{PhD Candidate}{University of Luxembourg}{}{Advisor: Prof. Alex Biryukov}{Security and Privacy of Blockchain Protocols and Applications}
 \cvlistitem{Described a P2P-level deanonymization method in Bitcoin, Monero, and Zcash}
-\cvlistitem{Developed a vulnerability detection tool for Solidity smart contracts}
-\cvlistitem{Designed a functional domain-specific language for financial contracts on Ethereum}
-\cvlistitem{Worked as a teaching assistant for a computer networking course}
-\cvlistitem{Supervised student projects on blockchain-related topics}
+\cvlistitem{Developed SmartCheck, a static vulnerability-detection tool for Solidity smart contracts}
+\cvlistitem{Designed Findel, a domain-specific language for financial contracts on Ethereum}
 
 \cventry{2013 -- 2016}{Information Security Analyst}{SmartDec}{Moscow}{Russia}{}
-\cvlistitem{Classified and formalized dangerous code patterns in various programming languages}
+\cvlistitem{Formalized unsafe code patterns for static analysis}
+
+\cventry{2008 -- 2013}{MSc, BSc}{Lomonosov Moscow State University}{Moscow}{Faculty of Computational Mathematics and Cybernetics}{}
 
 %\cventry{Oct 2014 -- Oct 2017}{Author and Translator}{Bitnovosti.com}{}{}{Bitnovosti is the leading Russian-language website on Bitcoin and related topics}
 %\cvlistitem{Writing and translating articles about Bitcoin and blockchain technologies}
@@ -106,54 +114,43 @@ I've worked across diverse topics—from smart contract security to P2P network 
 
 %-------------------------------
 
-%\section{Doctoral Thesis}
-%\cvitem{Title}{\emph{Security and Privacy of Blockchain Protocols and Applications}}
-%\cvitem{Year}{2020}
-%\cvitem{Supervisor}{Prof. Alex Biryukov}
-%\cvitem{Description}{A study of security and privacy aspects of Bitcoin, Ethereum, and the Lightning Network}
 
-%-------------------------------
-
-
-\section{Open Source Contributions}
-
-\cventry{}{LN Probing Simulator}{A simulator of probing attacks in the Lightning Network (Python)}{\url{https://github.com/s-tikhomirov/ln-probing-simulator}}{}{}
-\cventry{}{LN Jamming Simulator}{A jamming-focused Lightning Network simulator (Python)}{\url{https://github.com/s-tikhomirov/ln-jamming-simulator}}{}{}
-%\cventry{}{LN Jamming Simulator (Rust)}{A re-implementation of the jamming simulator in Rust}{\url{https://github.com/s-tikhomirov/ln-jamming-simulator-rust}}{}{}
+%\section{Open Source Contributions}
+%
 %\cventry{}{CryptoLUX asset management}{A PoC privacy-preserving smart contract solution for asset management}{Joint 1st prize at the Luxblock hackathon, 2017 (CryptoLUX team)}{}{}
 %\cventry{}{getroutevia}{A c-lightning plugin to generate routes via specified nodes}{https://github.com/s-tikhomirov/getroutevia}{}{}
 %\cventry{}{Pethreon}{An Ethereum smart contract for recurring payments}{https://github.com/s-tikhomirov/pethreon}{}{}
-\cventry{}{Smart Contract Languages}{A list of smart contract programming languages}{\url{https://github.com/s-tikhomirov/smart-contract-languages}}{}{}
+%\cventry{}{Smart Contract Languages}{A list of smart contract programming languages}{\url{https://github.com/s-tikhomirov/smart-contract-languages}}{}{}
 %\cventry{}{Blockchain Podcasts}{A list of podcasts about blockchain / cryptocurrency}{\url{https://github.com/s-tikhomirov/blockchain-podcasts}}{}{}
-\cventry{}{Solidity LaTeX Highlighting}{A {\LaTeX} template for Solidity code examples}{\url{https://github.com/s-tikhomirov/solidity-latex-highlighting}}{}{}
-
-
-
-\section{Podcast}
-
-\cventry{}{Basic Block Radio}{A tech-focused Russian-language podcast started in 2017 with 200+ episodes and guests from Matter Labs, Zerion, Solana, 1inch, Aave, Chainlink, and more}{\url{https://basicblockradio.com/}}{}{}
+%\cventry{}{Solidity LaTeX Highlighting}{A {\LaTeX} template for Solidity code examples}{\url{https://github.com/s-tikhomirov/solidity-latex-highlighting}}{}{}
 
 
 
 \section{Selected Publications}
 
-\cventry{2024}{H. Cornelius, S. Tikhomirov, A. Revuelta, S. P. Vivier, A. Challani}{The Waku Network as Infrastructure for dApps}{DLT 2024}{}{}
-\cventry{2022}{C. Shikhelman, S. Tikhomirov}{Unjamming Lightning: A Systematic Approach}{}{}{}
-\cventry{2021}{A. Biryukov, G. Naumenko, S. Tikhomirov}{Analysis and Probing of Parallel Channels in the Lightning Network}{FC 2022}{}{}
+\cventry{2026}{U.~Şen, S.~Tikhomirov, S.~Delhomme, N.~Bhati, C.~Grau}{Rate-Limiting Nullifiers for Gasless Sequencer Admission in Ethereum Layer-2 Rollups}{ePrint~2026/1666}{}{}
+\cventry{2024}{A.~Revuelta, S.~Tikhomirov, A.~Challani, H.~Cornelius, S.~P.~Vivier}{Message Latency in Waku Relay with Rate Limiting Nullifiers}{IEEE~DAPPS~2024}{}{}
+%\cventry{2024}{H. Cornelius, S. Tikhomirov, A. Revuelta, S. P. Vivier, A. Challani}{The Waku Network as Infrastructure for dApps}{DLT 2024}{}{}
+\cventry{2022}{C.~Shikhelman, S.~Tikhomirov}{Unjamming Lightning: A Systematic Approach}{ePrint~2022/1454}{}{}
+\cventry{2021}{A.~Biryukov, G.~Naumenko, S.~Tikhomirov}{Analysis and Probing of Parallel Channels in the Lightning Network}{FC~2022}{}{}
 %\cventry{2021}{R. Pickhardt, S. Tikhomirov, A. Biryukov, M. Nowostawski}{Security and Privacy of Lightning Network Payments with Uncertain Channel Balances}{}{}{}
 %\cventry{2020}{S.~Tikhomirov, R.~Pickhardt, A.~Biryukov, M.~Nowostawski}{Probing Channel Balances in the Lightning Network}{}{}{}
-\cventry{2020}{S.~Tikhomirov, P.~Moreno-Sanchez, M.~Maffei}{A Quantitative Analysis of Security, Anonymity and Scalability for the Lightning Network}{IEEE EuroS\&P, workshop}{}{}
-\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Deanonymization and Linkability of Cryptocurrency Transactions Based on Network Analysis}{IEEE EuroS\&P}{}{}
-%\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Security and Privacy of Mobile Wallet Users in Bitcoin, Dash, Monero, and Zcash}{Pervasive and Mobile Computing}{}{}
-%\cventry{2019}{A.~Biruykov, S.~Tikhomirov}{Transaction Clustering Using Network Traffic Analysis for Bitcoin and Derived Blockchains}{CryBlock 2019}{}{}
-\cventry{2018}{S.~Tikhomirov, E.~Voskresenskaya, I.~Ivanitskiy, R.~Takhaviev, E.~Marchenko, Y.~Aleksandrov}{SmartCheck: Static Analysis of Ethereum Smart Contracts}{WETSEB 2018}{}{}
+%\cventry{2020}{S.~Tikhomirov, P.~Moreno-Sanchez, M.~Maffei}{A Quantitative Analysis of Security, Anonymity and Scalability for the Lightning Network}{IEEE EuroS\&P, workshop}{}{}
+\cventry{2019}{A.~Biryukov, S.~Tikhomirov}{Deanonymization and Linkability of Cryptocurrency Transactions Based on Network Analysis}{IEEE~EuroS\&P}{}{}
+%\cventry{2019}{A.~Biryukov, S.~Tikhomirov}{Security and Privacy of Mobile Wallet Users in Bitcoin, Dash, Monero, and Zcash}{Pervasive and Mobile Computing}{}{}
+%\cventry{2019}{A.~Biryukov, S.~Tikhomirov}{Transaction Clustering Using Network Traffic Analysis for Bitcoin and Derived Blockchains}{CryBlock 2019}{}{}
+\cventry{2018}{S.~Tikhomirov, E.~Voskresenskaya, I.~Ivanitskiy, R.~Takhaviev, E.~Marchenko, Y.~Aleksandrov}{SmartCheck: Static Analysis of Ethereum Smart Contracts}{WETSEB~2018}{}{}
 %\cventry{2018}{A.~Biryukov, D.~Khovratovich, S.~Tikhomirov}{Privacy-preserving KYC on Ethereum}{ERCIM Blockchain Workshop 2018}{}{}
-\cventry{2017}{S.~Tikhomirov}{Ethereum: State of Knowledge and Research Perspectives}{FPS 2017}{}{}
-\cventry{2017}{A.~Biryukov, D.~Khovratovich, S.~Tikhomirov}{Findel: Secure Derivative Contracts for Ethereum}{FC 2017, workshop}{}{}
+%\cventry{2017}{S.~Tikhomirov}{Ethereum: State of Knowledge and Research Perspectives}{FPS 2017}{}{}
+\cventry{2017}{A.~Biryukov, D.~Khovratovich, S.~Tikhomirov}{Findel: Secure Derivative Contracts for Ethereum}{FC~2017, workshop}{}{}
 
 
 
 %-------------------------------
+
+\section{Podcast}
+
+\cvitem{}{Co-host, Basic~Block~Radio --- Russian-language technical podcast, 2017--present, 200+ episodes (\url{https://basicblockradio.com/})}
 
 %\section{Master Thesis}
 %\cvitem{Title}{\emph{Optimization of investment portfolio}}
@@ -162,14 +159,6 @@ I've worked across diverse topics—from smart contract security to P2P network 
 
 
 
-
-
-%-------------------------------
-
-\section{Education}
-\cventry{2016--2020}{University of Luxembourg}{}{Laboratory of Algorithmics, Cryptology and Security}{PhD: Security and Privacy of Blockchain Protocols and Applications. Advisor: Prof. Alex Biryukov}{}
-\cventry{2008--2013}{Lomonosov Moscow State University}{Faculty of Computational Mathematics and Cybernetics}{Department of Automation for Scientific Research}{MSc, BSc}{}
-%\cventry{1998--2008}{Moscow South-West Gymnasium \textnumero 1543}{}{}{}{}
 
 
 %-------------------------------
@@ -224,12 +213,12 @@ I've worked across diverse topics—from smart contract security to P2P network 
 \fi
 
 %-----------------------------
-\iftrue
+\iffalse
 \section{Programming Skills}
 
 \cvitem{Code}{\texttt{Solidity, Python (network simulations), Nim (libp2p),  Rust}}
-\cvitem{Markup}{\texttt{LaTeX, Markdown}}
-\cvitem{VCS}{\texttt{git}}
+%\cvitem{Markup}{\texttt{LaTeX, Markdown}}
+%\cvitem{VCS}{\texttt{git}}
 %\cvitem{Frameworks}{\textsc{Struts2, Sharepoint 2010, OpenEdx}}
 %\cvitem{Software}{\textsc{HP Fortify, IBM AppScan}}
 %\cvitem{OS}{\textsc{Windows, GNU/Linux}}
@@ -237,21 +226,21 @@ I've worked across diverse topics—from smart contract security to P2P network 
 
 %----------------------------
 
-\section{Languages}
+%\section{Languages}
 
 %\cvlanguage{English}{Fluent}{}
 % (Goethe-Zertifikat C2 2015)
-\cvitem{}{English: fluent, German: intermediate, Russian: native}
+%\cvitem{}{English: fluent, German: intermediate, Russian: native}
 
 %----------------------------
 
-\section{Nationality}
-
-\cvitem{}{Luxembourg (EU), Russia}
+%\section{Nationality}
+%
+%\cvitem{}{Luxembourg (EU), Russia}
 %-----------------------------
 
-\section{Hobbies}
-\renewcommand{\listitemsymbol}{-~} % Changes the symbol used for lists
-\cvitem{}{Hiking, cycling, podcasting}
+%\section{Hobbies}
+%\renewcommand{\listitemsymbol}{-~} % Changes the symbol used for lists
+%\cvitem{}{Hiking, cycling, podcasting}
 
 \end{document}

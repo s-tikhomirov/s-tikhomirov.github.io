@@ -10,6 +10,8 @@ Writing is the post list.
 
 Live site: https://s-tikhomirov.github.io/
 
+Work tracking: `_tasks/tasks.md`.
+
 ## Run locally
 
 Gems install under `$HOME/gems` so they do not mix with apt's `/var/lib/gems`.
@@ -43,3 +45,17 @@ bundle exec jekyll serve --livereload
 ```
 
 Open http://127.0.0.1:4000/ , http://127.0.0.1:4000/publications/ , http://127.0.0.1:4000/talks/ , and http://127.0.0.1:4000/writing/
+
+## CV commit hook
+
+The CV lives in `cv/` as LaTeX source.
+A pre-commit hook rebuilds `assets/Tikhomirov-CV.pdf` when staged changes touch `cv/` source files.
+
+After cloning, install the hook once:
+
+```bash
+./cv/install-hooks.sh
+```
+
+Needs `make` and `latexmk` (TeX Live) on the PATH.
+`make -C cv pdf` rebuilds the PDF by hand.

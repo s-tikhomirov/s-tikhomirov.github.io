@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+
+if ! git diff --cached --name-only --diff-filter=ACM \
+  | grep -qE '^cv/(Makefile|.*\.(tex|sty|cls|bib))$'; then
+  exit 0
+fi
+
+echo "pre-commit: rebuilding CV PDF"
+make -C cv pdf
+git add assets/Tikhomirov-CV.pdf

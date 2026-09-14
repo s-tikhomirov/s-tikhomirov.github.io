@@ -8,6 +8,8 @@ Hi, I'm Sergei!
 
 I am a protocol research engineer working on blockchains and decentralized technologies, with a focus on security and privacy of off-chain protocols and smart contracts. I hold a PhD from the University of Luxembourg.
 
+[CV (updated 2026-09)](/assets/Tikhomirov-CV.pdf)
+
 My work includes:
 
 * Off-chain [payment streams](https://github.com/logos-co/lez-payment-streams) for the Logos P2P network
